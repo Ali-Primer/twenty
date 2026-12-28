@@ -287,10 +287,10 @@ export const SETTINGS_COMPOSITE_FIELD_TYPE_CONFIGS = {
       {
         primaryPhoneCallingCode: '+1',
         primaryPhoneCountryCode: 'US',
-        primaryPhoneNumber: '612345789',
+        primaryPhoneNumber: '6123457890',
         additionalPhones: [
-          { number: '123456789', callingCode: '+1', countryCode: 'US' },
-          { number: '617272323', callingCode: '+1', countryCode: 'US' },
+          { number: '2345678901', callingCode: '+1', countryCode: 'US' },
+          { number: '6172723230', callingCode: '+1', countryCode: 'US' },
         ],
       },
       {
